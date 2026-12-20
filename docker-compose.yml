@@ -1,0 +1,17 @@
+services:
+  llm-gateway:
+    build: ./llm-gateway
+    ports:
+      - "8001:8000"
+    environment:
+      - USE_REAL_PROVIDERS=false
+
+  rag-hybrid-search:
+    build: ./rag-hybrid-search
+    ports:
+      - "8002:8000"
+
+  multi-agent-workflow:
+    build: ./multi-agent-workflow
+    ports:
+      - "8003:8000"
