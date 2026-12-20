@@ -1,0 +1,8 @@
+# Runtime dependencies. Mock mode needs nothing else — no API keys.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+httpx>=0.27
+
+# Optional, only for the opt-in integrations (uncomment if you use them):
+# redis>=5.0            # REDIS_URL rate limiting
+# psycopg[binary]>=3.1  # postgresql:// DATABASE_URL
