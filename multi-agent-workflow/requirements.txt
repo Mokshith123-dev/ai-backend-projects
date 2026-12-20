@@ -1,0 +1,15 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+# dev / tests
+pytest>=8.0
+httpx>=0.27
+Pillow>=10.0
+# optional, only if you use them (not required to run or test):
+# psycopg[binary]>=3.1     # PostgreSQL via DATABASE_URL
+# redis>=5.0               # Redis queue backend
+# celery>=5.3              # Celery workers
+# chromadb>=0.5            # vector memory
+# openai>=1.0              # optional LLM agent steps
+# anthropic>=0.25          # optional LLM agent steps
+# langgraph>=0.1           # optional graph orchestration
